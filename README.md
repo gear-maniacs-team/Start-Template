@@ -1,2 +1,2 @@
-# DECODE - 2025-2026
+# 16000 Gear Maniacs FTC start template
 
